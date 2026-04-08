@@ -1,0 +1,9 @@
+{
+  "name": "playwright-settimeout-repro",
+  "private": true,
+  "scripts": {
+    "test:1.56.1": "npm install @playwright/test@1.56.1 --no-save && PLAYWRIGHT_BROWSERS_PATH=./browsers/1.56.1 npx playwright install && PLAYWRIGHT_BROWSERS_PATH=./browsers/1.56.1 npx playwright test",
+    "test:1.57.0": "npm install @playwright/test@1.57.0 --no-save && PLAYWRIGHT_BROWSERS_PATH=./browsers/1.57.0 npx playwright install && PLAYWRIGHT_BROWSERS_PATH=./browsers/1.57.0 npx playwright test",
+    "test:latest": "npm install @playwright/test@latest --no-save && PLAYWRIGHT_BROWSERS_PATH=./browsers/latest npx playwright install && PLAYWRIGHT_BROWSERS_PATH=./browsers/latest npx playwright test"
+  }
+}
